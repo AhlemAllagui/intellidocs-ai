@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+venv/
+.env
+.env.*
+
+# Django
+staticfiles/
+media/
+
+# Vue.js / Node
+node_modules/
+dist/
+.vite/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
